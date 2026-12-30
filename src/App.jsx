@@ -11,8 +11,6 @@ import { useState, useEffect } from 'react';
 // ============================================================
 
 const SAVE_KEY = 'progressive_era_save_v1';
-// Home timeline (the Flashpoint landing page) — exit link at chapter/game end.
-const TIMELINE_URL = 'https://flashpointhistory.com';
 
 const INIT_METERS = {
   corporate: 80,
@@ -1548,7 +1546,6 @@ function ChapterEnd({ chapter, meters, onHub }) {
         <button className="btn btn-primary" onClick={onHub}>
           {chapter.id < CHAPTERS.length ? 'Next Chapter →' : 'Final Verdict →'}
         </button>
-        <a className="btn btn-secondary" href={TIMELINE_URL}>↩ Flashpoint Timeline</a>
       </div>
     </div>
   );
@@ -1589,7 +1586,6 @@ function VerdictScreen({ meters, onHub }) {
       </p>
       <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 8 }}>
         <button className="btn btn-secondary" onClick={onHub}>Back to Chapter Select</button>
-        <a className="btn btn-primary" href={TIMELINE_URL}>↩ All Flashpoint Games</a>
       </div>
     </div>
   );
